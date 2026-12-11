@@ -212,9 +212,6 @@
 
 [NekoSpeed](https://github.com/yume3210/NekoSpeed)，基于Go语言开发开源测试工具已上线，目前还在持续优化中，欢迎大家提出宝贵的建议，后续测试详情图计划由本项目生成。 
 
-## Coding Plan推荐 
-
-codex套餐或deepseek api
 
 ---
 
